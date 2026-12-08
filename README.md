@@ -1,1 +1,2 @@
-https://github.com/riddhimasharma1107-hash/Assignment--5-Profile-Card
+Assignment5-ProfileCard
+https://riddhimasharma1107-hash.github.io/Assignment--5-Profile-Card
